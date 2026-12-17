@@ -70,6 +70,7 @@ Give each gap an impact (high or low) and an effort (high or low), then sort:
 
 - [LocalBusiness schema templates for contractors](contractor-schema-templates.md)
 - [Local SEO priority worksheet](local-seo-priority-worksheet.md)
+- [How to track Google Business Profile clicks in GA4](track-google-business-profile-clicks-ga4.md)
 
 ## About
 
