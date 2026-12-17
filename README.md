@@ -66,6 +66,11 @@ Give each gap an impact (high or low) and an effort (high or low), then sort:
 | **High impact** | Do first | Plan next |
 | **Low impact** | Fit in when you can | Leave for now |
 
+## More templates
+
+- [LocalBusiness schema templates for contractors](contractor-schema-templates.md)
+- [Local SEO priority worksheet](local-seo-priority-worksheet.md)
+
 ## About
 
 Made by Malaika Aman, a local SEO specialist for service businesses in the UK, US, UAE, Canada and Saudi Arabia.
